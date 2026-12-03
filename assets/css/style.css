@@ -426,6 +426,7 @@ label.pill--btn:has(+ #f-files:focus-visible){outline:3px solid var(--c-on-ink);
 .cross{padding-bottom:var(--section)}
 .cross__band{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--s-4) var(--s-6);padding:var(--s-5) var(--s-5) var(--s-5) clamp(var(--s-5),calc(var(--vw) * 4),var(--s-8));background:var(--c-ink);color:var(--c-on-ink);border-radius:var(--r-xl);text-decoration:none}
 .cross__copy{display:grid;gap:var(--s-2)}
+.cross__brand{text-transform:none}
 .cross__title{font:400 var(--fs-xl)/1.25 var(--f-display);letter-spacing:-.01em}
 .cross__band:hover .btn{--btn-bg:#fff}
 .cross__band:hover .btn__icon{transform:rotate(45deg)}
