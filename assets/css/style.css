@@ -422,6 +422,15 @@ label.pill--btn:has(+ #f-files:focus-visible){outline:3px solid var(--c-on-ink);
 }
 
 /* ---------- Подвал ---------- */
+/* Баннер второго направления — узкая тёмная плашка перед подвалом */
+.cross{padding-bottom:var(--section)}
+.cross__band{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--s-4) var(--s-6);padding:var(--s-5) var(--s-5) var(--s-5) clamp(var(--s-5),calc(var(--vw) * 4),var(--s-8));background:var(--c-ink);color:var(--c-on-ink);border-radius:var(--r-xl);text-decoration:none}
+.cross__copy{display:grid;gap:var(--s-2)}
+.cross__title{font:400 var(--fs-xl)/1.25 var(--f-display);letter-spacing:-.01em}
+.cross__band:hover .btn{--btn-bg:#fff}
+.cross__band:hover .btn__icon{transform:rotate(45deg)}
+.cross__band:focus-visible{outline-offset:4px;border-radius:var(--r-xl)}
+@media (max-width:599px){.cross__band{padding:var(--s-5)}.cross__btn{width:100%}}
 .footer{overflow:hidden}
 .footer__row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--s-2) var(--s-5);padding-block:var(--s-5);background:linear-gradient(var(--c-line),var(--c-line)) 50% 0 / calc(100% - 2 * var(--gutter)) 1px no-repeat;font-size:var(--fs-s);color:var(--c-muted)}
 .footer__row a{color:inherit}
