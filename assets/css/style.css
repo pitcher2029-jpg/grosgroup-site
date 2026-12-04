@@ -291,7 +291,6 @@ svg{width:1em;height:1em}
 .split__media img{width:100%}
 .split__media--china img{-webkit-mask-image:var(--fade-6);mask-image:var(--fade-6);-webkit-mask-composite:source-in;mask-composite:intersect}
 .split__media--vent{grid-column:7 / -1;justify-self:center;max-width:600px}
-.vent__action{display:flex;justify-content:center;margin-top:var(--s-6)}
 @media (max-width:960px){
   .split{grid-template-columns:1fr;gap:var(--s-5)}
   .split__copy,.split__media,.split__media--vent{grid-column:1 / -1}
@@ -422,16 +421,17 @@ label.pill--btn:has(+ #f-files:focus-visible){outline:3px solid var(--c-on-ink);
 }
 
 /* ---------- Подвал ---------- */
-/* Баннер второго направления — узкая тёмная плашка перед подвалом */
-.cross{padding-bottom:var(--section)}
-.cross__band{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--s-4) var(--s-6);padding:var(--s-5) var(--s-5) var(--s-5) clamp(var(--s-5),calc(var(--vw) * 4),var(--s-8));background:var(--c-ink);color:var(--c-on-ink);border-radius:var(--r-xl);text-decoration:none}
-.cross__copy{display:grid;gap:var(--s-2)}
+/* Баннер второго направления в блоке вентиляции: тёмная карточка с тонкой сеткой */
+.cross{position:relative;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--s-6) var(--s-7);margin-top:clamp(var(--s-6),calc(var(--vw) * 4),var(--s-8));padding:clamp(var(--s-6),calc(var(--vw) * 3.5),var(--s-8)) clamp(var(--s-5),calc(var(--vw) * 5),var(--s-9));background-color:var(--c-ink);background-image:linear-gradient(rgba(250,249,247,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(250,249,247,.045) 1px,transparent 1px);background-size:32px 32px;background-position:-1px -1px;color:var(--c-on-ink);border-radius:var(--r-xl);text-decoration:none;overflow:hidden}
+.cross__copy{display:grid;gap:var(--s-3);max-width:44rem}
 .cross__brand{text-transform:none}
-.cross__title{font:400 var(--fs-xl)/1.25 var(--f-display);letter-spacing:-.01em}
-.cross__band:hover .btn{--btn-bg:#fff}
-.cross__band:hover .btn__icon{transform:rotate(45deg)}
-.cross__band:focus-visible{outline-offset:4px;border-radius:var(--r-xl)}
-@media (max-width:599px){.cross__band{padding:var(--s-5)}.cross__btn{width:100%}}
+.cross__title{font:400 var(--fs-2xl)/1.15 var(--f-display);letter-spacing:-.02em}
+.cross__title b{font-weight:800}
+.cross__text{font-size:var(--fs-m);line-height:1.5;color:var(--c-on-ink-muted)}
+.cross:hover .btn{--btn-bg:#fff}
+.cross:hover .btn__icon{transform:rotate(45deg)}
+.cross:focus-visible{outline-offset:4px;border-radius:var(--r-xl)}
+@media (max-width:599px){.cross__btn{width:100%;padding-left:var(--s-5)}}
 .footer{overflow:hidden}
 .footer__row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--s-2) var(--s-5);padding-block:var(--s-5);background:linear-gradient(var(--c-line),var(--c-line)) 50% 0 / calc(100% - 2 * var(--gutter)) 1px no-repeat;font-size:var(--fs-s);color:var(--c-muted)}
 .footer__row a{color:inherit}
